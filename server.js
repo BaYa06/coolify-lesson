@@ -2,9 +2,8 @@
 const http = require('node:http');
 
 const port = process.env.PORT || 3000;
-const version = '2';
+const version = '3';
 const greeting = process.env.GREETING || 'Привет из Coolify!';
-const greeting …:
 
 const server = http.createServer((req, res) => {
   console.log(`${new Date().toISOString()} ${req.method} ${req.url}`);
