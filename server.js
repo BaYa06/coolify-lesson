@@ -3,14 +3,14 @@ const http = require('node:http');
 
 const port = process.env.PORT || 3000;
 const version = '2';
-const greeting = process.env.GREETING ||  <h1>${greeting}</h1>;
+const greeting = process.env.GREETING || 'Привет из Coolify!';
 
 const server = http.createServer((req, res) => {
   console.log(`${new Date().toISOString()} ${req.method} ${req.url}`);
 
   if (req.url === '/') {
     res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8' });
-    res.end(`<h1>Привет из Coolify!</h1><p>Версия ${version}</p>`);
+    res.end(`<h1>${greeting}</h1><p>Версия ${version}</p>`);
     return;
   }
 
