@@ -2,7 +2,7 @@
 const http = require('node:http');
 
 const port = process.env.PORT || 3000;
-const version = '1';
+const version = '2';
 
 const server = http.createServer((req, res) => {
   console.log(`${new Date().toISOString()} ${req.method} ${req.url}`);
